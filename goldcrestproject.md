@@ -136,10 +136,4 @@ people and materials? - Mentor is Mr islam, Computer science teacher**
 Size?- \_\_\_\_\_\_\_
 
 Budget? - £50**
-
-
-
-
-
-
-
+this file works part 2
